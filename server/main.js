@@ -3,7 +3,11 @@ import cors from "cors";
 
 const app = express();
 app.use(express.json());
-app.use(cors());
+app.use(cors({
+  origin:[
+    'http://localhost:3000', 
+  ]
+}));
 
 import userRoute from "../routes/userRoute.js";
 app.use("/api/users/", userRoute);
