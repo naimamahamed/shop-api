@@ -1,7 +1,7 @@
 import express from "express";
 import { createProduct, getAllProducts, deleteProduct } from "../controllers/productsController.js";
 import { verifyToken } from "../middleware/authmiddleware.js";
-import { adminCheck } from "../middleware/adminmiddleware.js";
+import { adminCheck } from "../middleware/adminmiddleWare.js";
 
 const routes = express.Router();
 
